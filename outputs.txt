@@ -1,0 +1,16 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	outputs.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+commit 7e546b934929420ec316cf86ab1f799483c9f68d
+Author: sharanya <sharanyavelagandula@gmail.com>
+Date:   Wed Aug 13 06:50:55 2025 +0530
+
+    Initial commit with two files
+* main
+origin	https://github.com/VSharanya/lab2-git (fetch)
+origin	https://github.com/VSharanya/lab2-git (push)
